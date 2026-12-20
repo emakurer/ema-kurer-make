@@ -1,0 +1,8 @@
+[
+  {
+    "name": "trackingNumber",
+    "type": "text",
+    "label": "Tracking Number",
+    "required": true
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "name": "cancelled",
+    "type": "boolean",
+    "label": "Cancelled"
+  },
+  {
+    "name": "alreadyCancelled",
+    "type": "boolean",
+    "label": "Already Cancelled"
+  },
+  {
+    "name": "parcel",
+    "type": "collection",
+    "label": "Parcel",
+    "spec": [
+      {
+        "name": "id",
+        "type": "text",
+        "label": "Parcel ID"
+      },
+      {
+        "name": "trackingNumber",
+        "type": "text",
+        "label": "Tracking Number"
+      },
+      {
+        "name": "status",
+        "type": "text",
+        "label": "Status"
+      },
+      {
+        "name": "trackingUrl",
+        "type": "url",
+        "label": "Tracking URL"
+      },
+      {
+        "name": "test",
+        "type": "boolean",
+        "label": "Test Mode"
+      }
+    ]
+  }
+]

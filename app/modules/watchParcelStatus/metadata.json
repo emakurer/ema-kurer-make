@@ -1,0 +1,7 @@
+{
+  "name": "watchParcelStatus",
+  "label": "Watch Parcel Status",
+  "description": "Triggers immediately when EMA Kurer posts a parcel status webhook event.",
+  "type": "instant_trigger",
+  "webhook": "parcelStatusWebhook"
+}

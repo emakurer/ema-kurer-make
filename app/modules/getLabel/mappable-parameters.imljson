@@ -1,0 +1,25 @@
+[
+  {
+    "name": "trackingNumber",
+    "type": "text",
+    "label": "Tracking Number",
+    "required": true
+  },
+  {
+    "name": "format",
+    "type": "select",
+    "label": "Label Format",
+    "default": "pdf",
+    "required": false,
+    "options": [
+      {
+        "label": "PDF",
+        "value": "pdf"
+      },
+      {
+        "label": "ZPL (Thermal Printer)",
+        "value": "zpl"
+      }
+    ]
+  }
+]

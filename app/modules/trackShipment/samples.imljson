@@ -1,0 +1,27 @@
+{
+  "trackingNumber": "EMA-2026-000123",
+  "status": "OUT_FOR_DELIVERY",
+  "statusLabel": "Ude til levering",
+  "trackingUrl": "https://emakurer.dk/track/EMA-2026-000123",
+  "orderReference": "ORD-10042",
+  "test": true,
+  "serviceType": "SAME_DAY_EVENING",
+  "recipientName": "Mette Jensen",
+  "deliveryAddress": "Bredgade 45, 2. th",
+  "deliveryCity": "Taastrup",
+  "deliveryPostal": "2630",
+  "timeline": [
+    {
+      "status": "CREATED",
+      "statusLabel": "Oprettet",
+      "at": "2026-12-21T12:15:00Z",
+      "note": null
+    },
+    {
+      "status": "OUT_FOR_DELIVERY",
+      "statusLabel": "Ude til levering",
+      "at": "2026-12-21T17:40:00Z",
+      "note": "Aftenrute Sjælland"
+    }
+  ]
+}

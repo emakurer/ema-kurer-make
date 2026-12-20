@@ -1,0 +1,27 @@
+[
+  {
+    "name": "data",
+    "type": "buffer",
+    "label": "Label Data"
+  },
+  {
+    "name": "fileName",
+    "type": "filename",
+    "label": "File Name"
+  },
+  {
+    "name": "contentType",
+    "type": "text",
+    "label": "Content Type"
+  },
+  {
+    "name": "trackingNumber",
+    "type": "text",
+    "label": "Tracking Number"
+  },
+  {
+    "name": "format",
+    "type": "text",
+    "label": "Format"
+  }
+]

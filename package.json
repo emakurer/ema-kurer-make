@@ -1,0 +1,20 @@
+{
+  "name": "ema-kurer-make-app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Make.com Custom App (IMLJSON / Make Apps SDK) for EMA Kurer ApS Customer API v1",
+  "license": "MIT",
+  "author": {
+    "name": "EMA Kurer ApS",
+    "email": "kontakt@emakurer.dk",
+    "url": "https://emakurer.dk"
+  },
+  "scripts": {
+    "validate": "node src/validator.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  }
+}

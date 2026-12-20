@@ -1,0 +1,51 @@
+[
+  {
+    "name": "statusFilter",
+    "type": "select",
+    "label": "Filter by Parcel Status",
+    "multiple": true,
+    "required": false,
+    "help": "Leave empty to receive all parcel status events.",
+    "options": [
+      {
+        "label": "Created (CREATED)",
+        "value": "CREATED"
+      },
+      {
+        "label": "Picked Up (PICKED_UP)",
+        "value": "PICKED_UP"
+      },
+      {
+        "label": "Arrived at Hub (ARRIVED_AT_HUB)",
+        "value": "ARRIVED_AT_HUB"
+      },
+      {
+        "label": "Out for Delivery (OUT_FOR_DELIVERY)",
+        "value": "OUT_FOR_DELIVERY"
+      },
+      {
+        "label": "Delivered (DELIVERED)",
+        "value": "DELIVERED"
+      },
+      {
+        "label": "Delivery Failed (DELIVERY_FAILED)",
+        "value": "DELIVERY_FAILED"
+      },
+      {
+        "label": "Returned to Sender (RETURNED_TO_SENDER)",
+        "value": "RETURNED_TO_SENDER"
+      },
+      {
+        "label": "Cancelled (CANCELLED)",
+        "value": "CANCELLED"
+      }
+    ]
+  },
+  {
+    "name": "webhookSecret",
+    "type": "password",
+    "label": "Webhook Shared Secret (optional)",
+    "help": "If configured in EMA Kurer portal, verified against the X-EMA-Webhook-Secret header.",
+    "required": false
+  }
+]

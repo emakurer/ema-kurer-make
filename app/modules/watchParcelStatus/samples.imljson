@@ -1,0 +1,11 @@
+{
+  "event": "parcel.status_changed",
+  "trackingNumber": "EMA-2026-000123",
+  "orderReference": "ORD-10042",
+  "status": "DELIVERED",
+  "statusLabel": "Leveret",
+  "trackingUrl": "https://emakurer.dk/track/EMA-2026-000123",
+  "occurredAt": "2026-12-21T19:14:00Z",
+  "note": "Leveret ved hoveddør",
+  "test": false
+}

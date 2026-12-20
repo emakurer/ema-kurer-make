@@ -1,0 +1,17 @@
+[
+  {
+    "name": "apiKey",
+    "type": "password",
+    "label": "API Key",
+    "help": "Your EMA Kurer Customer API v1 key (ema_test_... or ema_live_...). Sent in the X-EMA-API-Key header.",
+    "required": true
+  },
+  {
+    "name": "baseUrl",
+    "type": "url",
+    "label": "Base URL",
+    "help": "Defaults to https://api.emakurer.dk/api/v1",
+    "default": "https://api.emakurer.dk/api/v1",
+    "required": false
+  }
+]

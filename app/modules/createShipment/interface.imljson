@@ -1,0 +1,61 @@
+[
+  {
+    "name": "duplicate",
+    "type": "boolean",
+    "label": "Duplicate"
+  },
+  {
+    "name": "parcel",
+    "type": "collection",
+    "label": "Parcel",
+    "spec": [
+      {
+        "name": "id",
+        "type": "text",
+        "label": "Parcel ID"
+      },
+      {
+        "name": "trackingNumber",
+        "type": "text",
+        "label": "Tracking Number"
+      },
+      {
+        "name": "status",
+        "type": "text",
+        "label": "Status"
+      },
+      {
+        "name": "trackingUrl",
+        "type": "url",
+        "label": "Tracking URL"
+      },
+      {
+        "name": "test",
+        "type": "boolean",
+        "label": "Test Mode"
+      }
+    ]
+  },
+  {
+    "name": "warning",
+    "type": "collection",
+    "label": "Address Warning",
+    "spec": [
+      {
+        "name": "field",
+        "type": "text",
+        "label": "Field"
+      },
+      {
+        "name": "code",
+        "type": "text",
+        "label": "Code"
+      },
+      {
+        "name": "message",
+        "type": "text",
+        "label": "Message"
+      }
+    ]
+  }
+]

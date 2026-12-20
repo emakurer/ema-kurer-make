@@ -1,0 +1,7 @@
+{
+  "name": "getLabel",
+  "label": "Get a Shipping Label",
+  "description": "Downloads a shipping label in PDF or ZPL format via GET /parcels/{trackingNumber}/label.{format}.",
+  "type": "action",
+  "connection": "ema-kurer-api"
+}

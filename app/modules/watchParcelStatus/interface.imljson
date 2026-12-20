@@ -1,0 +1,47 @@
+[
+  {
+    "name": "event",
+    "type": "text",
+    "label": "Event Type"
+  },
+  {
+    "name": "trackingNumber",
+    "type": "text",
+    "label": "Tracking Number"
+  },
+  {
+    "name": "orderReference",
+    "type": "text",
+    "label": "Order Reference"
+  },
+  {
+    "name": "status",
+    "type": "text",
+    "label": "Parcel Status"
+  },
+  {
+    "name": "statusLabel",
+    "type": "text",
+    "label": "Status Label"
+  },
+  {
+    "name": "trackingUrl",
+    "type": "url",
+    "label": "Tracking URL"
+  },
+  {
+    "name": "occurredAt",
+    "type": "date",
+    "label": "Occurred At"
+  },
+  {
+    "name": "note",
+    "type": "text",
+    "label": "Note"
+  },
+  {
+    "name": "test",
+    "type": "boolean",
+    "label": "Test Mode"
+  }
+]

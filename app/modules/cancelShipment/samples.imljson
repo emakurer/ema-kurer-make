@@ -1,0 +1,11 @@
+{
+  "cancelled": true,
+  "alreadyCancelled": false,
+  "parcel": {
+    "id": "pcl_01JEMA0001",
+    "trackingNumber": "EMA-2026-000123",
+    "status": "CANCELLED",
+    "trackingUrl": "https://emakurer.dk/track/EMA-2026-000123",
+    "test": true
+  }
+}

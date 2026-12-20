@@ -1,0 +1,56 @@
+{
+  "name": "ema-kurer",
+  "label": "EMA Kurer",
+  "version": "1.0.0",
+  "theme": "#0B1F3A",
+  "description": "Evening parcel delivery on Sjælland (18:15–22:30) via EMA Kurer ApS Customer API v1. Dry parcels only, max 11 kg.",
+  "base": "base.imljson",
+  "connections": [
+    {
+      "name": "ema-kurer-api",
+      "label": "EMA Kurer API Key",
+      "type": "account",
+      "path": "connections/ema-kurer-api"
+    }
+  ],
+  "webhooks": [
+    {
+      "name": "parcelStatusWebhook",
+      "label": "EMA Kurer Parcel Status Webhook",
+      "type": "web",
+      "path": "webhooks/parcelStatusWebhook"
+    }
+  ],
+  "modules": [
+    {
+      "name": "createShipment",
+      "label": "Create a Shipment",
+      "type": "action",
+      "path": "modules/createShipment"
+    },
+    {
+      "name": "trackShipment",
+      "label": "Track a Shipment",
+      "type": "action",
+      "path": "modules/trackShipment"
+    },
+    {
+      "name": "getLabel",
+      "label": "Get a Shipping Label",
+      "type": "action",
+      "path": "modules/getLabel"
+    },
+    {
+      "name": "cancelShipment",
+      "label": "Cancel a Shipment",
+      "type": "action",
+      "path": "modules/cancelShipment"
+    },
+    {
+      "name": "watchParcelStatus",
+      "label": "Watch Parcel Status",
+      "type": "instant_trigger",
+      "path": "modules/watchParcelStatus"
+    }
+  ]
+}

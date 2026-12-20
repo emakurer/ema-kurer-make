@@ -1,0 +1,9 @@
+[
+  {
+    "name": "trackingNumber",
+    "type": "text",
+    "label": "Tracking Number",
+    "help": "EMA Kurer tracking number (e.g. EMA-2026-000123).",
+    "required": true
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "url": "{{ifempty(parameters.baseUrl, 'https://api.emakurer.dk/api/v1')}}/health",
+  "method": "GET",
+  "headers": {
+    "X-EMA-API-Key": "{{parameters.apiKey}}",
+    "Accept": "application/json",
+    "User-Agent": "EMA-Kurer-Make-App/1.0"
+  },
+  "response": {
+    "valid": "{{body.ok == true}}",
+    "metadata": {
+      "type": "text",
+      "value": "{{if(body.test, 'Test mode (ema_test_)', 'Live mode (ema_live_)')}}"
+    },
+    "error": {
+      "message": "[{{statusCode}}] {{ifempty(body.error, 'Invalid EMA Kurer API key or unreachable API')}}"
+    }
+  },
+  "log": {
+    "sanitize": [
+      "request.headers.X-EMA-API-Key"
+    ]
+  }
+}

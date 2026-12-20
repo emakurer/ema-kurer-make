@@ -1,0 +1,7 @@
+{
+  "url": "/parcels/{{encodeURL(parameters.trackingNumber)}}/cancel",
+  "method": "POST",
+  "response": {
+    "output": "{{body}}"
+  }
+}

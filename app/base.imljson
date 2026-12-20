@@ -1,0 +1,20 @@
+{
+  "baseUrl": "{{ifempty(connection.baseUrl, 'https://api.emakurer.dk/api/v1')}}",
+  "headers": {
+    "X-EMA-API-Key": "{{connection.apiKey}}",
+    "Accept": "application/json",
+    "User-Agent": "EMA-Kurer-Make-App/1.0"
+  },
+  "response": {
+    "error": {
+      "message": "[{{statusCode}}] {{ifempty(body.error, 'EMA Kurer API request failed')}}{{if(body.code, ' (' + body.code + ')', '')}}{{if(body.field, ' [field: ' + body.field + ']', '')}}",
+      "type": "{{switch(statusCode; 401; 'InvalidAccessTokenError'; 403; 'InvalidAccessTokenError'; 400; 'DataError'; 422; 'DataError'; 429; 'RateLimitError'; 'ConnectionError')}}"
+    }
+  },
+  "log": {
+    "sanitize": [
+      "request.headers.X-EMA-API-Key",
+      "request.headers.x-ema-api-key"
+    ]
+  }
+}

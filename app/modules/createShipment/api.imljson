@@ -1,0 +1,23 @@
+{
+  "url": "/parcels",
+  "method": "POST",
+  "body": {
+    "orderReference": "{{parameters.orderReference}}",
+    "recipientName": "{{parameters.recipientName}}",
+    "deliveryAddress": "{{parameters.deliveryAddress}}",
+    "deliveryPostal": "{{parameters.deliveryPostal}}",
+    "deliveryCity": "{{parameters.deliveryCity}}",
+    "deliveryAddress2": "{{parameters.deliveryAddress2}}",
+    "careOf": "{{parameters.careOf}}",
+    "recipientCompany": "{{parameters.recipientCompany}}",
+    "recipientPhone": "{{parameters.recipientPhone}}",
+    "recipientEmail": "{{parameters.recipientEmail}}",
+    "serviceType": "{{ifempty(parameters.serviceType, 'SAME_DAY_EVENING')}}",
+    "weightKg": "{{parameters.weightKg}}",
+    "codAmountDkk": "{{parameters.codAmountDkk}}",
+    "source": "{{ifempty(parameters.source, 'api_v1')}}"
+  },
+  "response": {
+    "output": "{{body}}"
+  }
+}

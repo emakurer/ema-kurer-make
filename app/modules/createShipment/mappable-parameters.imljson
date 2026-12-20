@@ -1,0 +1,140 @@
+[
+  {
+    "name": "orderReference",
+    "type": "text",
+    "label": "Order Reference",
+    "help": "Unique webshop or ERP order reference (idempotency key).",
+    "required": true
+  },
+  {
+    "name": "recipientName",
+    "type": "text",
+    "label": "Recipient Name",
+    "required": true
+  },
+  {
+    "name": "deliveryAddress",
+    "type": "text",
+    "label": "Delivery Address",
+    "help": "Street name, house number, floor/door.",
+    "required": true
+  },
+  {
+    "name": "deliveryPostal",
+    "type": "text",
+    "label": "Delivery Postal Code",
+    "help": "4-digit Danish Sjælland postal code (1000–3699 or 4000–4799, excluding non-bridged ferry islands 4244, 4245, 4305, 4592).",
+    "required": true
+  },
+  {
+    "name": "deliveryCity",
+    "type": "text",
+    "label": "Delivery City",
+    "required": false
+  },
+  {
+    "name": "deliveryAddress2",
+    "type": "text",
+    "label": "Delivery Address Line 2",
+    "required": false
+  },
+  {
+    "name": "careOf",
+    "type": "text",
+    "label": "Care Of (c/o)",
+    "required": false
+  },
+  {
+    "name": "recipientCompany",
+    "type": "text",
+    "label": "Recipient Company",
+    "required": false
+  },
+  {
+    "name": "recipientPhone",
+    "type": "text",
+    "label": "Recipient Phone",
+    "required": false
+  },
+  {
+    "name": "recipientEmail",
+    "type": "email",
+    "label": "Recipient Email",
+    "required": false
+  },
+  {
+    "name": "serviceType",
+    "type": "select",
+    "label": "Service Type",
+    "default": "SAME_DAY_EVENING",
+    "required": false,
+    "options": [
+      {
+        "label": "Same-Day Evening (SAME_DAY_EVENING)",
+        "value": "SAME_DAY_EVENING"
+      },
+      {
+        "label": "Evening (EVENING)",
+        "value": "EVENING"
+      },
+      {
+        "label": "Aftenlevering (AFTENLEVERING)",
+        "value": "AFTENLEVERING"
+      },
+      {
+        "label": "Express (EXPRESS)",
+        "value": "EXPRESS"
+      },
+      {
+        "label": "Next Day (NEXT_DAY)",
+        "value": "NEXT_DAY"
+      },
+      {
+        "label": "Within 2 Days (WITHIN_2_DAYS)",
+        "value": "WITHIN_2_DAYS"
+      },
+      {
+        "label": "Standard (STANDARD)",
+        "value": "STANDARD"
+      }
+    ]
+  },
+  {
+    "name": "weightKg",
+    "type": "number",
+    "label": "Weight (kg)",
+    "help": "Dry parcels only (no chilled or frozen goods). Maximum weight is 11 kg.",
+    "validate": {
+      "min": 0.01,
+      "max": 11
+    },
+    "required": false
+  },
+  {
+    "name": "codAmountDkk",
+    "type": "number",
+    "label": "COD Amount (DKK)",
+    "required": false
+  },
+  {
+    "name": "source",
+    "type": "select",
+    "label": "Source",
+    "default": "api_v1",
+    "required": false,
+    "options": [
+      {
+        "label": "API v1",
+        "value": "api_v1"
+      },
+      {
+        "label": "Shopify",
+        "value": "shopify"
+      },
+      {
+        "label": "WooCommerce",
+        "value": "woocommerce"
+      }
+    ]
+  }
+]

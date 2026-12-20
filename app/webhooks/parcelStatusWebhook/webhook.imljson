@@ -1,0 +1,18 @@
+{
+  "condition": "{{if(length(parameters.statusFilter) > 0, contains(parameters.statusFilter, body.status), true)}}",
+  "verify": {
+    "header": "X-EMA-Webhook-Secret",
+    "secret": "{{parameters.webhookSecret}}"
+  },
+  "output": {
+    "event": "{{ifempty(body.event, 'parcel.status_changed')}}",
+    "trackingNumber": "{{ifempty(body.trackingNumber, body.parcel.trackingNumber)}}",
+    "orderReference": "{{ifempty(body.orderReference, body.parcel.orderReference)}}",
+    "status": "{{ifempty(body.status, body.parcel.status)}}",
+    "statusLabel": "{{body.statusLabel}}",
+    "trackingUrl": "{{ifempty(body.trackingUrl, body.parcel.trackingUrl)}}",
+    "occurredAt": "{{ifempty(body.occurredAt, body.at)}}",
+    "note": "{{body.note}}",
+    "test": "{{ifempty(body.test, false)}}"
+  }
+}

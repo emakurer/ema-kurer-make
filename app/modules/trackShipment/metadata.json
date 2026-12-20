@@ -1,0 +1,7 @@
+{
+  "name": "trackShipment",
+  "label": "Track a Shipment",
+  "description": "Retrieves current parcel status and full event timeline via GET /parcels/{trackingNumber}.",
+  "type": "action",
+  "connection": "ema-kurer-api"
+}

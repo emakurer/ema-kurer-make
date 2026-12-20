@@ -1,0 +1,7 @@
+{
+  "name": "createShipment",
+  "label": "Create a Shipment",
+  "description": "Creates a new evening-delivery parcel via POST /parcels. Road-connected Sjælland (1000–3699, 4000–4799 excl. ferry islands), dry parcels only, max 11 kg.",
+  "type": "action",
+  "connection": "ema-kurer-api"
+}

@@ -1,0 +1,17 @@
+{
+  "url": "/parcels/{{encodeURL(parameters.trackingNumber)}}/label.{{ifempty(parameters.format, 'pdf')}}",
+  "method": "GET",
+  "headers": {
+    "Accept": "{{if(parameters.format == 'zpl', 'text/plain', 'application/pdf')}}"
+  },
+  "response": {
+    "type": "binary",
+    "output": {
+      "data": "{{body}}",
+      "fileName": "ema-label-{{parameters.trackingNumber}}.{{ifempty(parameters.format, 'pdf')}}",
+      "contentType": "{{if(parameters.format == 'zpl', 'text/plain', 'application/pdf')}}",
+      "trackingNumber": "{{parameters.trackingNumber}}",
+      "format": "{{ifempty(parameters.format, 'pdf')}}"
+    }
+  }
+}

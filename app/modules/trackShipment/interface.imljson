@@ -1,0 +1,87 @@
+[
+  {
+    "name": "trackingNumber",
+    "type": "text",
+    "label": "Tracking Number"
+  },
+  {
+    "name": "status",
+    "type": "text",
+    "label": "Status"
+  },
+  {
+    "name": "statusLabel",
+    "type": "text",
+    "label": "Status Label"
+  },
+  {
+    "name": "trackingUrl",
+    "type": "url",
+    "label": "Tracking URL"
+  },
+  {
+    "name": "orderReference",
+    "type": "text",
+    "label": "Order Reference"
+  },
+  {
+    "name": "test",
+    "type": "boolean",
+    "label": "Test Mode"
+  },
+  {
+    "name": "serviceType",
+    "type": "text",
+    "label": "Service Type"
+  },
+  {
+    "name": "recipientName",
+    "type": "text",
+    "label": "Recipient Name"
+  },
+  {
+    "name": "deliveryAddress",
+    "type": "text",
+    "label": "Delivery Address"
+  },
+  {
+    "name": "deliveryCity",
+    "type": "text",
+    "label": "Delivery City"
+  },
+  {
+    "name": "deliveryPostal",
+    "type": "text",
+    "label": "Delivery Postal Code"
+  },
+  {
+    "name": "timeline",
+    "type": "array",
+    "label": "Timeline",
+    "spec": {
+      "type": "collection",
+      "spec": [
+        {
+          "name": "status",
+          "type": "text",
+          "label": "Status"
+        },
+        {
+          "name": "statusLabel",
+          "type": "text",
+          "label": "Status Label"
+        },
+        {
+          "name": "at",
+          "type": "date",
+          "label": "Timestamp"
+        },
+        {
+          "name": "note",
+          "type": "text",
+          "label": "Note"
+        }
+      ]
+    }
+  }
+]

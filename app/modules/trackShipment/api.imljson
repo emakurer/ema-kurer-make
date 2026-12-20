@@ -1,0 +1,7 @@
+{
+  "url": "/parcels/{{encodeURL(parameters.trackingNumber)}}",
+  "method": "GET",
+  "response": {
+    "output": "{{body}}"
+  }
+}

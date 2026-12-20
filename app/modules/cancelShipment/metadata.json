@@ -1,0 +1,7 @@
+{
+  "name": "cancelShipment",
+  "label": "Cancel a Shipment",
+  "description": "Cancels an unpicked shipment via POST /parcels/{trackingNumber}/cancel.",
+  "type": "action",
+  "connection": "ema-kurer-api"
+}
